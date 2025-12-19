@@ -88,5 +88,5 @@ dataloader = DataLoader()
 dataloader.load_data(data)
 
 elementy = dataloader.pobierz_element(czyWszystkie=True, ignoruj="id")
-elementy.data_preprocessing(MinMaxNormalization=False)
+elementy.data_preprocessing(MinMaxNormalization=True)
 print(elementy)
